@@ -1,0 +1,4 @@
+n,consultas_por_lote,repeticiones,semilla,binaria_us,lineal_us,claves_binaria,claves_lineal,indice_nombre_ms,consultas_amortizacion,merge_precio_ms,insercion_precio_ms
+100,48,5,2026,4.5569,52.1756,8.88,100.0,0.606,13,0.0727,0.1393
+1000,48,5,2026,6.8714,551.9813,12.0,1000.0,10.2362,19,1.1089,16.2784
+5000,48,5,2026,8.7426,2968.2806,14.71,5000.0,68.1573,24,7.0671,465.8544

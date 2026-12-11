@@ -1,15 +1,15 @@
-# BuscaPro · Proyecto final
+# BuscaPro
 
 BuscaPro es un catálogo local de productos para buscar coincidencias exactas, ordenar el inventario y actualizar registros desde la consola. El proyecto compara **búsqueda binaria con búsqueda lineal** y **Merge Sort con ordenación por inserción** sobre las mismas entradas.
 
-## Entrega
+## Archivos de entrega
 
 - [Informe técnico en PDF](entrega/Informe-Final-BuscaPro.pdf)
 - [Rúbrica de BuscaPro](entrega/Rubrica-BuscaPro.pdf)
 - [Descargar video demostrativo en MP4](https://raw.githubusercontent.com/lhuamanih-sys/Actividad-Examen-Final-Proyecto-Final-/main/entrega/Video-BuscaPro.mp4)
 - [Mediciones del experimento](resultados/tiempos.csv) y [efecto del orden de entrada](resultados/orden_de_entrada.csv)
 
-## Ejecutar
+## Cómo ejecutar el programa
 
 Requiere Python 3.10 o posterior. No requiere compilación ni instalar paquetes. Desde la raíz del repositorio, ejecuta estos comandos. En Windows se puede usar `py` si `python` no está disponible.
 
@@ -32,7 +32,7 @@ python buscapro.py --catalogo catalogo_demo.csv editar P-109 --cantidad 20
 python buscapro.py --catalogo catalogo_demo.csv buscar codigo P-109
 ```
 
-## Pruebas y experimento
+## Pruebas y mediciones
 
 ```bash
 python -m unittest -v
@@ -41,7 +41,7 @@ python experimento.py --salida mediciones
 
 El experimento genera catálogos de 100, 1 000 y 5 000 productos con la semilla 2026. Cada lote de búsqueda tiene 48 consultas con 24 nombres presentes y 24 ausentes. Se utilizan medianas de cinco repeticiones. El tiempo de construir el índice por nombre se informa por separado. Las ordenaciones devuelven una lista nueva en ambos casos y se comparan por precio. Los CSV en `resultados/` contienen las mediciones citadas en el informe. Los tiempos absolutos dependen del equipo y de la carga durante la ejecución.
 
-## Código
+## Archivos del programa
 
 | Archivo | Contenido |
 | --- | --- |

@@ -5,7 +5,7 @@ BuscaPro es un catálogo local de productos para buscar coincidencias exactas, o
 ## Entrega
 
 - [Informe técnico en PDF](entrega/Informe-Final-BuscaPro.pdf)
-- [Rúbrica respondida en PDF](entrega/Rubrica-Respondida-BuscaPro.pdf)
+- [Rúbrica de BuscaPro](entrega/Rubrica-BuscaPro.pdf)
 - [Descargar video demostrativo en MP4](https://raw.githubusercontent.com/lhuamanih-sys/Actividad-Examen-Final-Proyecto-Final-/main/entrega/Video-BuscaPro.mp4)
 - [Mediciones del experimento](resultados/tiempos.csv) y [efecto del orden de entrada](resultados/orden_de_entrada.csv)
 
